@@ -17,7 +17,13 @@ Tell your coding agent:
 
 It reads `SKILL.md`, adds the server-side logging, checks that events arrive, and builds the dashboard once you give it a PostHog personal API key.
 
-To install it as a skill:
+To install it as a skill, for Claude Code, Codex, Cursor and most other agents:
+
+```bash
+npx skills add arthurkatcher/posthog-ai-traffic
+```
+
+Or by hand:
 
 ```bash
 git clone https://github.com/arthurkatcher/posthog-ai-traffic ~/.claude/skills/posthog-ai-traffic   # Claude Code
